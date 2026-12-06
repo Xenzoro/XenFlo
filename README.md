@@ -515,7 +515,7 @@ I reviewed every change, ran the builds, and kept a running log of what broke on
 
 ## How I learned the codebase
 
-Building with an AI pair programmer only works if I can explain the design myself, so I studied the code chapter by chapter. The **[study guide](docs/understanding-xenflo/xenflo-study-guide.pdf)** walks from a pasted URL to a saved knowledge base, with diagrams, real code, and check-yourself questions, and **[my handwritten notes](docs/understanding-xenflo/my-notes.pdf)** are what I wrote while working through it. Both are in [docs/understanding-xenflo/](docs/understanding-xenflo/), with a suggested reading order.
+Building with an AI pair programmer only works if I can explain the design myself, so I studied the code chapter by chapter. The **[study guide](https://drive.google.com/file/d/1PI4vKTTwRfo0AC4l2XAuzfjBJaTUaSHD/view)** (in Google Drive, `drive:moflo/xenflo/study-notes/xenflo-study-guide`) walks from a pasted URL to a saved knowledge base, with diagrams, real code, and check-yourself questions, and **[my handwritten notes](docs/understanding-xenflo/my-notes.pdf)** are what I wrote while working through it. Both are in [docs/understanding-xenflo/](docs/understanding-xenflo/), with a suggested reading order.
 
 ---
 

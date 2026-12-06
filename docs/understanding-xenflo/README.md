@@ -4,7 +4,7 @@ How I learned this codebase well enough to explain every file.
 
 | File | What it is |
 |---|---|
-| [xenflo-study-guide.pdf](xenflo-study-guide.pdf) | A 93-page study guide in 12 chapters (dark theme), from pasting a URL to saving a knowledge base. Each chapter has diagrams, the real code with file and line references, "why it's built this way" notes, and check-yourself questions with answers. |
+| [xenflo-study-guide.pdf](https://drive.google.com/file/d/1PI4vKTTwRfo0AC4l2XAuzfjBJaTUaSHD/view) (Google Drive, `drive:moflo/xenflo/study-notes/xenflo-study-guide`) | A 93-page study guide in 12 chapters (dark theme), from pasting a URL to saving a knowledge base. Each chapter has diagrams, the real code with file and line references, "why it's built this way" notes, and check-yourself questions with answers. |
 | [my-notes.pdf](my-notes.pdf) | My handwritten notes on the study guide. It's **one large board** on a single page, so zoom in to read it. |
 
 ## Suggested reading order
